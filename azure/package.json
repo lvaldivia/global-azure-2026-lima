@@ -1,0 +1,8 @@
+{
+  "name": "npc-function",
+  "version": "1.0.0",
+  "dependencies": {
+    "@azure/cosmos": "^4.9.2",
+    "openai": "^4.28.0"
+  }
+}
